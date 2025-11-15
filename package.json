@@ -2,7 +2,7 @@
   "name": "node-project-template",
   "version": "1.0.0",
   "description": "This is a repository for hosting a basic Node project template that has support for typescript, express, eslint and prettier integration",
-  "main": "index.ts",
+  "main": "index.js",
   "scripts": {
     "dev": "nodemon src/index.ts"
   },
