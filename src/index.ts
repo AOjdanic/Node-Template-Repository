@@ -1,17 +1,12 @@
-import http from "node:http";
 import { env } from "./lib/env.ts";
+import express from "express";
 
-const server = http.createServer((req, res) => {
-  if (req.url === "/") {
-    res.setHeader("Content-Type", "application/json");
-    res.end(
-      JSON.stringify({
-        message: "Hello there",
-      })
-    );
-  }
+const app = express();
+
+app.get("/", (_req, res) => {
+  res.status(200).json({ message: "Hello there" });
 });
 
-server.listen(env.PORT, env.HOSTNAME, () => {
+app.listen(env.PORT, env.HOSTNAME, () => {
   console.log("server started");
 });
