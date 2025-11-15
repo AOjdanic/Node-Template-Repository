@@ -18,7 +18,7 @@ export default defineConfig([
     plugins: { json },
     language: 'json/json',
     extends: ['json/recommended'],
-    ignores: ['tsconfig.json'],
+    ignores: ['tsconfig.json', 'package-lock.json'],
   },
   eslintConfigPrettier,
 ]);
